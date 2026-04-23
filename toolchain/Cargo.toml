@@ -21,3 +21,4 @@ moon_pdk_api = "2.0.3"
 proto_pdk = { workspace = true }
 serde = { workspace = true , features = ["derive"] }
 serde_json = { workspace = true }
+example_plugin = { path = "../tool", default-features = false }

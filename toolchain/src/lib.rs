@@ -1,6 +1,6 @@
 use extism_pdk::*;
 use moon_pdk_api::*;
-
+pub use example_plugin::*;
 
 #[plugin_fn]
 pub fn register_toolchain(

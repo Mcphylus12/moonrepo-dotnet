@@ -396,6 +396,7 @@ dependencies = [
 name = "example_toolchain"
 version = "0.0.1"
 dependencies = [
+ "example_plugin",
  "extism-pdk",
  "moon_pdk",
  "moon_pdk_api",
