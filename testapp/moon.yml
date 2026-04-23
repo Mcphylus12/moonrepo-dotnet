@@ -1,0 +1,11 @@
+language: 'dotnet'
+
+tasks:
+  run:
+    command: 'dotnet run'
+    inputs:
+      - '/**/*.cs'
+      - '/**/*.csproj'
+    outputs:
+      - 'bin'
+      - 'obj'

@@ -1,0 +1,4 @@
+
+
+dotnet:
+  plugin: file://../target/wasm32-wasip1/debug/example_toolchain.wasm

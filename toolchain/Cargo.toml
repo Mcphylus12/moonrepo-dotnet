@@ -1,0 +1,23 @@
+[package]
+name = "example_toolchain"
+version = "0.0.1"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ['cdylib']
+
+[profile.release]
+codegen-units = 1
+debug = false
+lto = true
+opt-level = "s"
+panic = "abort"
+
+[dependencies]
+extism-pdk = { workspace = true }
+moon_pdk = "2.0.3"
+moon_pdk_api = "2.0.3"
+proto_pdk = { workspace = true }
+serde = { workspace = true , features = ["derive"] }
+serde_json = { workspace = true }

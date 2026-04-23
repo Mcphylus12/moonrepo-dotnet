@@ -1,0 +1,5 @@
+moon = "latest"
+dotnet = "latest"
+
+[plugins.tools]
+dotnet = "file://./target/wasm32-wasip1/debug/example_plugin.wasm"
