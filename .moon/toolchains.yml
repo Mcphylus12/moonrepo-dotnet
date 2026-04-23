@@ -1,4 +1,6 @@
-
+proto:
+  version: 0.56.4
 
 dotnet:
   plugin: file://../target/wasm32-wasip1/debug/example_toolchain.wasm
+  version: 9

@@ -1,11 +1,8 @@
 language: 'dotnet'
-
 tasks:
   run:
+    toolchain: 'dotnet'
     command: 'dotnet run'
-    inputs:
-      - '/**/*.cs'
-      - '/**/*.csproj'
-    outputs:
-      - 'bin'
-      - 'obj'
+    options:
+      cache: false
+      persistent: true
